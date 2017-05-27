@@ -5,7 +5,6 @@ Youtube: [https://www.youtube.com/watch?v=ybmUZfqEnSw](https://www.youtube.com/w
 Vimeo: [https://vimeo.com/219232937](https://vimeo.com/219232937)<br/>
 Tumblr: [https://elaineracudaoficial.tumblr.com/](https://elaineracudaoficial.tumblr.com/)<br/>
 Flickr: [https://www.flickr.com/photos/151119822@N04/34932222835/in/dateposted-public/](https://www.flickr.com/photos/151119822@N04/34932222835/in/dateposted-public/)<br/>
-Github: [LINK](LINK)<br/>
-Instagram: [LINK](LINK)<br/>
-About.me: [LINK](LINK)<br/>
-Twitter: [LINK](LINK)<br/>
+Instagram: [https://www.instagram.com/elaineracuda9537/](https://www.instagram.com/elaineracuda9537/)<br/>
+About.me: [https://about.me/racuda](https://about.me/racuda)<br/>
+Twitter: [https://twitter.com/RacudaElaine](https://twitter.com/RacudaElaine)<br/>
